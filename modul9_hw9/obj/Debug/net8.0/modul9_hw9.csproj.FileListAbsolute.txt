@@ -1,0 +1,14 @@
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\bin\Debug\net8.0\modul9_hw9.exe
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\bin\Debug\net8.0\modul9_hw9.deps.json
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\bin\Debug\net8.0\modul9_hw9.runtimeconfig.json
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\bin\Debug\net8.0\modul9_hw9.dll
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\bin\Debug\net8.0\modul9_hw9.pdb
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.AssemblyInfoInputs.cache
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.AssemblyInfo.cs
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.csproj.CoreCompileInputs.cache
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.dll
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\refint\modul9_hw9.dll
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.pdb
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\modul9_hw9.genruntimeconfig.cache
+C:\Users\gulden\RiderProjects\modul9_hw9\modul9_hw9\obj\Debug\net8.0\ref\modul9_hw9.dll
